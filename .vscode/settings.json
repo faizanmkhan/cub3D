@@ -1,0 +1,7 @@
+{
+	"files.associations": {
+		"minimal.h": "c",
+		"parse_map.h": "c",
+		"renderer.h": "c"
+	}
+}
